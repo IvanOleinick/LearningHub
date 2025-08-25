@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <title>Learning Hub — План</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<main id="root">
+    <h1>Learning Hub — План</h1>
+
+    <section>
+        <h2>1) Инициализация проекта</h2>
+        <ul>
+            <li>Создать Vite + React + TypeScript.</li>
+            <li>Подключить Tailwind.</li>
+            <li>Установить Redux Toolkit и React-Redux.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>2) Базовая структура</h2>
+        <ul>
+            <li>Разбить на каталоги: <code>pages</code>, <code>components</code>, <code>demos</code>, <code>data</code> (TS-модули), <code>features</code> (RTK), <code>utils</code>.</li>
+            <li>Добавить пустые заглушки страниц: <code>Home</code>, <code>Topic</code>, <code>Quiz</code>.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>3) Redux Store</h2>
+        <ul>
+            <li>Настроить <code>store</code> через RTK.</li>
+            <li>Создать минимальные слайсы: <code>quiz</code>, <code>topics</code> (пока каркас).</li>
+            <li>Обернуть приложение в <code>&lt;Provider&gt;</code>.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>4) Типы проекта</h2>
+        <ul>
+            <li>Описать базовые типы: термин, вопрос, тема, демо.</li>
+            <li>Подключить их к слайсам и модулям данных.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>5) Данные в TS-модулях</h2>
+        <ul>
+            <li>Создать файлы <code>data/terms.ts</code>, <code>data/questions.ts</code>, <code>data/topics.ts</code>.</li>
+            <li>Экспортировать массивы/объекты с данными (с типами).</li>
+            <li>Заполнить минимальными примерами для проверки потока данных.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>6) Маршрутизация</h2>
+        <ul>
+            <li>Настроить переходы: <code>Home → Topic/:id → Quiz</code>.</li>
+            <li>Проверить, что URL управляет выбором темы.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>7) Главная страница (Home)</h2>
+        <ul>
+            <li>Вывести список тем из <code>topics</code>.</li>
+            <li>Организовать переход в выбранную тему.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>8) Страница темы (Topic)</h2>
+        <ul>
+            <li>Последовательность: краткая теория → код-пример → демо.</li>
+            <li>Теорию подтягивать по <code>termIds</code>.</li>
+            <li>Код-пример брать из описания темы.</li>
+            <li>Демо подключать через реестр компонентов (<code>demoId → компонент</code>).</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>9) Реестр демо</h2>
+        <ul>
+            <li>Создать карту <code>demoId → компонент</code>.</li>
+            <li>Подключить несколько базовых демо и проверить рендер по <code>demoIds</code>.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>10) Викторина (Quiz)</h2>
+        <ul>
+            <li>Подключить вопросы из <code>questions.ts</code>.</li>
+            <li>Реализовать режимы: «общая» и «по теме».</li>
+            <li>Добавить подсчёт очков и завершение.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>11) Персистентность</h2>
+        <ul>
+            <li>Сохранять минимальные данные (результаты квиза, выбранная тема) в <code>localStorage</code>.</li>
+            <li>Возможные варианты: использовать <strong>redux-persist</strong> или реализовать через <strong>подписку на store</strong>.</li>
+            <li><em>Выбор варианта — на рассмотрении; позже принять решение, что удобнее для проекта.</em></li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>12) UI и удобства</h2>
+        <ul>
+            <li>Минимально стилизовать Tailwind’ом.</li>
+            <li>Добавить простую навигацию/хедер для переходов между разделами.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>13) Наполнение контентом</h2>
+        <ul>
+            <li>Постепенно расширять: добавлять темы, термины, вопросы и демо.</li>
+            <li>Держать связки «тема → термины/демо/код» в одном месте.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>14) Проверка связности</h2>
+        <ul>
+            <li>Пройти сценарий: выбрать тему → изучить → запустить демо → пройти викторину.</li>
+            <li>Убедиться, что состояние корректно сохраняется и читается.</li>
+        </ul>
+    </section>
+</main>
+</body>
+</html>
